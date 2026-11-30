@@ -1,0 +1,127 @@
+JAVA PROGRAMMING – MCQs
+
+1. Who invented Java Programming?
+
+a) Guido van Rossum
+b) James Gosling
+c) Dennis Ritchie
+d) Bjarne Stroustrup
+
+Answer: b) James Gosling
+
+2. Which statement is true about Java?
+
+a) Java is a sequence-dependent programming language
+b) Java is a code-dependent programming language
+c) Java is a platform-dependent programming language
+d) Java is a platform-independent programming language
+
+Answer: d) Java is a platform-independent programming language
+
+3. Which component is used to compile, debug and execute Java programs?
+
+a) JRE
+b) JIT
+c) JDK
+d) JVM
+
+Answer: c) JDK
+
+Explanation: JDK (Java Development Kit) provides all the tools required to compile, debug and execute Java programs.
+
+4. Which one of the following is NOT a Java feature?
+
+a) Object-oriented
+b) Use of pointers
+c) Portable
+d) Dynamic and Extensible
+
+Answer: b) Use of pointers
+
+Explanation: Java does not support explicit pointer manipulation. Its features include portability, object-oriented programming, security, robustness and dynamic behaviour.
+
+5. Which of these cannot be used for a variable name in Java?
+
+a) Identifier & keyword
+b) Identifier
+c) Keyword
+d) None of the mentioned
+
+Answer: c) Keyword
+
+Explanation: Keywords are reserved words in Java and cannot be used as variable names. Examples: class, int, for.
+
+6. What is the extension of Java code files?
+
+a) .js
+b) .txt
+c) .class
+d) .java
+
+Answer: d) .java
+
+Explanation: Java source code files are saved with the .java extension.
+
+7. What will be the output of the following Java code?
+
+class increment {
+    public static void main(String args[]) {
+        int g = 3;
+        System.out.print(++g * 8);
+    }
+}
+
+a) 32
+b) 33
+c) 24
+d) 25
+
+Answer: a) 32
+
+Explanation: The ++g operator increments g before using it.
+
+g = 3 becomes 4.
+
+4 × 8 = 32.
+
+8. Which environment variable is used to set the Java path?
+
+a) MAVEN_Path
+b) JavaPATH
+c) JAVA
+d) JAVA_HOME
+
+Answer: d) JAVA_HOME
+
+Explanation: JAVA_HOME stores the path to the Java installation directory.
+
+9. What will be the output of the following Java program?
+
+class output {
+    public static void main(String args[]) {
+        double a, b, c;
+
+        a = 3.0 / 0;
+        b = 0 / 4.0;
+        c = 0 / 0.0;
+
+        System.out.println(a);
+        System.out.println(b);
+        System.out.println(c);
+    }
+}
+
+a) NaN
+b) Infinity
+c) 0.0
+d) All of the mentioned
+
+Answer: d) All of the mentioned
+
+Explanation:
+
+- a = 3.0 / 0 gives Infinity.
+- b = 0 / 4.0 gives 0.0.
+- c = 0 / 0.0 gives NaN (Not a Number).
+
+Java supports Infinity and NaN for floating-point calculations.
